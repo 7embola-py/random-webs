@@ -214,7 +214,7 @@ body {
     }
 
     .top-grid {
-      @apply grid grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0 px-5;
+      @apply grid grid-cols-1 md:grid-cols-12 gap-5 mb-5 md:px-0 px-5;
 
       >div {
         @apply rounded-3xl overflow-hidden h-72 relative;
@@ -316,25 +316,25 @@ body {
     }
 
     .recipe {
-      @apply flex max-md:flex-col gap-10 md:items-center justify-between w-full lg:absolute bottom-0;
+      @apply flex max-md:flex-col gap-10 md:items-end justify-between w-full lg:absolute bottom-5;
 
       .info {
         @apply space-y-4 lg:translate-y-20;
 
         #title {
-          @apply font-modern-negra md:text-6xl text-3xl text-yellow max-w-40;
+          @apply font-modern-negra md:text-5xl text-2xl text-yellow max-w-40;
         }
       }
 
       .details {
-        @apply space-y-5 md:max-w-md text-left;
+        @apply space-y-4 md:max-w-sm text-left md:translate-x-20;
 
         h2 {
-          @apply md:text-5xl text-3xl font-serif;
+          @apply md:text-3xl text-2xl font-serif;
         }
 
         p {
-          @apply md:text-lg pe-5;
+          @apply md:text-base text-sm opacity-80 pe-5;
         }
       }
     }
